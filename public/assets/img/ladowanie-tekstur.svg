@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+  <defs>
+    <linearGradient id="lesson-ladowanie-tekstur-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1512"/>
+      <stop offset=".55" stop-color="#06100d"/>
+      <stop offset="1" stop-color="#030806"/>
+    </linearGradient>
+    <radialGradient id="lesson-ladowanie-tekstur-halo" cx="50%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity=".30"/>
+      <stop offset=".45" stop-color="#fbbf24" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lesson-ladowanie-tekstur-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset=".5" stop-color="#fcd34d"/>
+      <stop offset="1" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="lesson-ladowanie-tekstur-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14211c"/>
+      <stop offset="1" stop-color="#0a1310"/>
+    </linearGradient>
+    <radialGradient id="lesson-ladowanie-tekstur-sphere" cx="34%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset=".42" stop-color="#fcd34d"/>
+      <stop offset=".78" stop-color="#fbbf24"/>
+      <stop offset="1" stop-color="#b45309"/>
+    </radialGradient>
+    <linearGradient id="lesson-ladowanie-tekstur-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity=".13"/>
+    </linearGradient>
+    <pattern id="lesson-ladowanie-tekstur-grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0V46" fill="none" stroke="#fde68a" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <pattern id="lesson-ladowanie-tekstur-checker" width="56" height="56" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="#fde68a" fill-opacity=".20"/>
+      <rect x="28" y="28" width="28" height="28" fill="#fde68a" fill-opacity=".20"/>
+      <rect x="28" width="28" height="28" fill="#fbbf24" fill-opacity=".08"/>
+      <rect y="28" width="28" height="28" fill="#fbbf24" fill-opacity=".08"/>
+    </pattern>
+    <filter id="lesson-ladowanie-tekstur-glow" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="lesson-ladowanie-tekstur-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    
+  </defs>
+  <rect width="1200" height="750" fill="url(#lesson-ladowanie-tekstur-bg)"/>
+  <rect width="1200" height="750" fill="url(#lesson-ladowanie-tekstur-halo)"/>
+  <rect width="1200" height="750" fill="url(#lesson-ladowanie-tekstur-grid)" opacity=".55"/>
+  <g transform="translate(600 380)">
+      <ellipse cx="0" cy="250" rx="250" ry="46" fill="#000" opacity=".45" filter="url(#lesson-ladowanie-tekstur-soft)"/>
+      <polygon points="0,-220 260,-90 0,40 -260,-90" fill="#b45309" opacity=".9"/>
+      <polygon points="-260,-90 0,40 0,300 -260,170" fill="#78350f"/>
+      <polygon points="260,-90 0,40 0,300 260,170" fill="#92400e"/>
+      <g stroke="#fbbf24" stroke-opacity=".55" stroke-width="3">
+        <line x1="-260" y1="-90" x2="0" y2="40"/><line x1="260" y1="-90" x2="0" y2="40"/>
+        <line x1="-260" y1="40" x2="0" y2="170"/><line x1="260" y1="40" x2="0" y2="170"/>
+        <line x1="0" y1="-220" x2="0" y2="40"/><line x1="0" y1="40" x2="0" y2="300"/>
+      </g>
+    </g>
+    <text x="600" y="690" fill="#fde68a" fill-opacity="0.7" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">stb_image → GL_RGBA8 + sRGB</text>
+  <rect x="1" y="1" width="1198" height="748" rx="2" fill="none" stroke="#fde68a" stroke-opacity=".08"/>
+</svg>

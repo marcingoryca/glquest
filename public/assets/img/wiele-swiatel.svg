@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+  <defs>
+    <linearGradient id="lesson-wiele-swiatel-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1512"/>
+      <stop offset=".55" stop-color="#06100d"/>
+      <stop offset="1" stop-color="#030806"/>
+    </linearGradient>
+    <radialGradient id="lesson-wiele-swiatel-halo" cx="50%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity=".30"/>
+      <stop offset=".45" stop-color="#a78bfa" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lesson-wiele-swiatel-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ddd6fe"/>
+      <stop offset=".5" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#5b21b6"/>
+    </linearGradient>
+    <linearGradient id="lesson-wiele-swiatel-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14211c"/>
+      <stop offset="1" stop-color="#0a1310"/>
+    </linearGradient>
+    <radialGradient id="lesson-wiele-swiatel-sphere" cx="34%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#ddd6fe"/>
+      <stop offset=".42" stop-color="#c4b5fd"/>
+      <stop offset=".78" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#5b21b6"/>
+    </radialGradient>
+    <linearGradient id="lesson-wiele-swiatel-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity=".13"/>
+    </linearGradient>
+    <pattern id="lesson-wiele-swiatel-grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0V46" fill="none" stroke="#ddd6fe" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <pattern id="lesson-wiele-swiatel-checker" width="56" height="56" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="#ddd6fe" fill-opacity=".20"/>
+      <rect x="28" y="28" width="28" height="28" fill="#ddd6fe" fill-opacity=".20"/>
+      <rect x="28" width="28" height="28" fill="#a78bfa" fill-opacity=".08"/>
+      <rect y="28" width="28" height="28" fill="#a78bfa" fill-opacity=".08"/>
+    </pattern>
+    <filter id="lesson-wiele-swiatel-glow" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="lesson-wiele-swiatel-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    
+  </defs>
+  <rect width="1200" height="750" fill="url(#lesson-wiele-swiatel-bg)"/>
+  <rect width="1200" height="750" fill="url(#lesson-wiele-swiatel-halo)"/>
+  <rect width="1200" height="750" fill="url(#lesson-wiele-swiatel-grid)" opacity=".55"/>
+  <g><line x1="0" y1="540.0" x2="1200" y2="540.0" stroke="#ddd6fe" stroke-opacity="0.040"/><line x1="0" y1="546.1" x2="1200" y2="546.1" stroke="#ddd6fe" stroke-opacity="0.052"/><line x1="0" y1="559.9" x2="1200" y2="559.9" stroke="#ddd6fe" stroke-opacity="0.064"/><line x1="0" y1="579.6" x2="1200" y2="579.6" stroke="#ddd6fe" stroke-opacity="0.076"/><line x1="0" y1="604.6" x2="1200" y2="604.6" stroke="#ddd6fe" stroke-opacity="0.088"/><line x1="0" y1="634.5" x2="1200" y2="634.5" stroke="#ddd6fe" stroke-opacity="0.100"/><line x1="0" y1="668.8" x2="1200" y2="668.8" stroke="#ddd6fe" stroke-opacity="0.112"/><line x1="0" y1="707.4" x2="1200" y2="707.4" stroke="#ddd6fe" stroke-opacity="0.124"/><line x1="0" y1="750.0" x2="1200" y2="750.0" stroke="#ddd6fe" stroke-opacity="0.136"/><line x1="600" y1="540" x2="-160" y2="750" stroke="#ddd6fe" stroke-opacity=".055"/><line x1="600" y1="540" x2="-65" y2="750" stroke="#ddd6fe" stroke-opacity=".055"/><line x1="600" y1="540" x2="30" y2="750" stroke="#ddd6fe" stroke-opacity=".055"/><line x1="600" y1="540" x2="125" y2="750" stroke="#ddd6fe" stroke-opacity=".055"/><line x1="600" y1="540" x2="220" y2="750" stroke="#ddd6fe" stroke-opacity=".055"/><line x1="600" y1="540" x2="315" y2="750" stroke="#ddd6fe" stroke-opacity=".055"/><line x1="600" y1="540" x2="410" y2="750" stroke="#ddd6fe" stroke-opacity=".055"/><line x1="600" y1="540" x2="505" y2="750" stroke="#ddd6fe" stroke-opacity=".055"/><line x1="600" y1="540" x2="600" y2="750" stroke="#ddd6fe" stroke-opacity=".055"/><line x1="600" y1="540" x2="695" y2="750" stroke="#ddd6fe" stroke-opacity=".055"/><line x1="600" y1="540" x2="790" y2="750" stroke="#ddd6fe" stroke-opacity=".055"/><line x1="600" y1="540" x2="885" y2="750" stroke="#ddd6fe" stroke-opacity=".055"/><line x1="600" y1="540" x2="980" y2="750" stroke="#ddd6fe" stroke-opacity=".055"/><line x1="600" y1="540" x2="1075" y2="750" stroke="#ddd6fe" stroke-opacity=".055"/><line x1="600" y1="540" x2="1170" y2="750" stroke="#ddd6fe" stroke-opacity=".055"/><line x1="600" y1="540" x2="1265" y2="750" stroke="#ddd6fe" stroke-opacity=".055"/><line x1="600" y1="540" x2="1360" y2="750" stroke="#ddd6fe" stroke-opacity=".055"/><rect y="540" width="1200" height="210" fill="url(#lesson-wiele-swiatel-floor)"/></g>
+    <g opacity="1">
+    <ellipse cx="400" cy="522.4" rx="65.6" ry="16" fill="#000" opacity=".38" filter="url(#lesson-wiele-swiatel-soft)"/>
+    <polygon points="400,420 480,460 400,500 320,460" fill="#c4b5fd" opacity=".92"/>
+    <polygon points="320,460 400,500 400,546.4 320,506.4" fill="#5b21b6"/>
+    <polygon points="480,460 400,500 400,546.4 480,506.4" fill="#a78bfa" opacity=".72"/>
+    <polygon points="400,420 480,460 400,500 320,460" fill="none" stroke="#ddd6fe" stroke-opacity=".5"/>
+  </g>
+    <g opacity="1">
+    <ellipse cx="650" cy="546.8" rx="49.199999999999996" ry="12" fill="#000" opacity=".38" filter="url(#lesson-wiele-swiatel-soft)"/>
+    <polygon points="650,470 710,500 650,530 590,500" fill="#67e8f9" opacity=".92"/>
+    <polygon points="590,500 650,530 650,564.8 590,534.8" fill="#0e7490"/>
+    <polygon points="710,500 650,530 650,564.8 710,534.8" fill="#22d3ee" opacity=".72"/>
+    <polygon points="650,470 710,500 650,530 590,500" fill="none" stroke="#a5f3fc" stroke-opacity=".5"/>
+  </g>
+    <g filter="url(#lesson-wiele-swiatel-glow)">
+    <circle cx="300" cy="260" r="26" fill="#fcd34d" opacity=".5"/>
+    <circle cx="300" cy="260" r="10.92" fill="#fff" opacity=".85"/>
+  </g>
+    <g filter="url(#lesson-wiele-swiatel-glow)">
+    <circle cx="720" cy="220" r="22" fill="#fda4af" opacity=".5"/>
+    <circle cx="720" cy="220" r="9.24" fill="#fff" opacity=".85"/>
+  </g>
+    <g filter="url(#lesson-wiele-swiatel-glow)">
+    <circle cx="960" cy="320" r="18" fill="#67e8f9" opacity=".5"/>
+    <circle cx="960" cy="320" r="7.56" fill="#fff" opacity=".85"/>
+  </g>
+    <g stroke="#fcd34d" stroke-opacity=".18">
+      <line x1="300" y1="260" x2="400" y2="460"/><line x1="720" y1="220" x2="650" y2="500"/>
+    </g>
+    <text x="600" y="690" fill="#ddd6fe" fill-opacity="0.7" font-family="ui-monospace,Consolas,monospace" font-size="16" text-anchor="middle" letter-spacing="1">directional · point · spot</text>
+  <rect x="1" y="1" width="1198" height="748" rx="2" fill="none" stroke="#ddd6fe" stroke-opacity=".08"/>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+  <defs>
+    <linearGradient id="lesson-srodowisko-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1512"/>
+      <stop offset=".55" stop-color="#06100d"/>
+      <stop offset="1" stop-color="#030806"/>
+    </linearGradient>
+    <radialGradient id="lesson-srodowisko-halo" cx="50%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#10b981" stop-opacity=".30"/>
+      <stop offset=".45" stop-color="#10b981" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lesson-srodowisko-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6ee7b7"/>
+      <stop offset=".5" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="lesson-srodowisko-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14211c"/>
+      <stop offset="1" stop-color="#0a1310"/>
+    </linearGradient>
+    <radialGradient id="lesson-srodowisko-sphere" cx="34%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#6ee7b7"/>
+      <stop offset=".42" stop-color="#34d399"/>
+      <stop offset=".78" stop-color="#10b981"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </radialGradient>
+    <linearGradient id="lesson-srodowisko-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity=".13"/>
+    </linearGradient>
+    <pattern id="lesson-srodowisko-grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0V46" fill="none" stroke="#6ee7b7" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <pattern id="lesson-srodowisko-checker" width="56" height="56" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="#6ee7b7" fill-opacity=".20"/>
+      <rect x="28" y="28" width="28" height="28" fill="#6ee7b7" fill-opacity=".20"/>
+      <rect x="28" width="28" height="28" fill="#10b981" fill-opacity=".08"/>
+      <rect y="28" width="28" height="28" fill="#10b981" fill-opacity=".08"/>
+    </pattern>
+    <filter id="lesson-srodowisko-glow" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="lesson-srodowisko-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    
+  </defs>
+  <rect width="1200" height="750" fill="url(#lesson-srodowisko-bg)"/>
+  <rect width="1200" height="750" fill="url(#lesson-srodowisko-halo)"/>
+  <rect width="1200" height="750" fill="url(#lesson-srodowisko-grid)" opacity=".55"/>
+  
+    <rect x="230" y="90" width="740" height="500" rx="16" fill="#08120f" stroke="#34d399" stroke-opacity=".45" stroke-width="2"/>
+    <rect x="230" y="90" width="740" height="40" rx="16" fill="#0d1a16"/>
+    <circle cx="260" cy="110" r="6" fill="#fb7185"/><circle cx="282" cy="110" r="6" fill="#fbbf24"/><circle cx="304" cy="110" r="6" fill="#34d399"/>
+    <text x="600" y="116" fill="#6ee7b7" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">GLQuest — kontekst 4.6 Core</text>
+    <polygon points="600,220 810,500 390,500" fill="url(#lesson-srodowisko-metal)" opacity=".85" filter="url(#lesson-srodowisko-glow)"/>
+    <text x="600" y="640" fill="#6ee7b7" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">glfwCreateWindow(1280, 720, ...)</text>
+  <rect x="1" y="1" width="1198" height="748" rx="2" fill="none" stroke="#6ee7b7" stroke-opacity=".08"/>
+</svg>

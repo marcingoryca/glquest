@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+  <defs>
+    <linearGradient id="lesson-atlas-i-array-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1512"/>
+      <stop offset=".55" stop-color="#06100d"/>
+      <stop offset="1" stop-color="#030806"/>
+    </linearGradient>
+    <radialGradient id="lesson-atlas-i-array-halo" cx="50%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity=".30"/>
+      <stop offset=".45" stop-color="#a78bfa" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lesson-atlas-i-array-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ddd6fe"/>
+      <stop offset=".5" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#5b21b6"/>
+    </linearGradient>
+    <linearGradient id="lesson-atlas-i-array-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14211c"/>
+      <stop offset="1" stop-color="#0a1310"/>
+    </linearGradient>
+    <radialGradient id="lesson-atlas-i-array-sphere" cx="34%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#ddd6fe"/>
+      <stop offset=".42" stop-color="#c4b5fd"/>
+      <stop offset=".78" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#5b21b6"/>
+    </radialGradient>
+    <linearGradient id="lesson-atlas-i-array-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity=".13"/>
+    </linearGradient>
+    <pattern id="lesson-atlas-i-array-grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0V46" fill="none" stroke="#ddd6fe" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <pattern id="lesson-atlas-i-array-checker" width="56" height="56" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="#ddd6fe" fill-opacity=".20"/>
+      <rect x="28" y="28" width="28" height="28" fill="#ddd6fe" fill-opacity=".20"/>
+      <rect x="28" width="28" height="28" fill="#a78bfa" fill-opacity=".08"/>
+      <rect y="28" width="28" height="28" fill="#a78bfa" fill-opacity=".08"/>
+    </pattern>
+    <filter id="lesson-atlas-i-array-glow" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="lesson-atlas-i-array-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    
+  </defs>
+  <rect width="1200" height="750" fill="url(#lesson-atlas-i-array-bg)"/>
+  <rect width="1200" height="750" fill="url(#lesson-atlas-i-array-halo)"/>
+  <rect width="1200" height="750" fill="url(#lesson-atlas-i-array-grid)" opacity=".55"/>
+  <g transform="translate(600 220) skewX(-28)">
+          <rect x="-260" y="-40" width="520" height="72" rx="6" fill="#a78bfa" fill-opacity="0.1" stroke="#c4b5fd" stroke-opacity=".45"/>
+          <text x="0" y="6" fill="#ddd6fe" fill-opacity="0.7" font-family="ui-monospace,Consolas,monospace" font-size="13" text-anchor="middle" letter-spacing="1">warstwa 0</text>
+        </g><g transform="translate(600 312) skewX(-28)">
+          <rect x="-260" y="-40" width="520" height="72" rx="6" fill="#a78bfa" fill-opacity="0.16" stroke="#c4b5fd" stroke-opacity=".45"/>
+          <text x="0" y="6" fill="#ddd6fe" fill-opacity="0.7" font-family="ui-monospace,Consolas,monospace" font-size="13" text-anchor="middle" letter-spacing="1">warstwa 1</text>
+        </g><g transform="translate(600 404) skewX(-28)">
+          <rect x="-260" y="-40" width="520" height="72" rx="6" fill="#a78bfa" fill-opacity="0.22" stroke="#c4b5fd" stroke-opacity=".45"/>
+          <text x="0" y="6" fill="#ddd6fe" fill-opacity="0.7" font-family="ui-monospace,Consolas,monospace" font-size="13" text-anchor="middle" letter-spacing="1">warstwa 2</text>
+        </g><g transform="translate(600 496) skewX(-28)">
+          <rect x="-260" y="-40" width="520" height="72" rx="6" fill="#a78bfa" fill-opacity="0.28" stroke="#c4b5fd" stroke-opacity=".45"/>
+          <text x="0" y="6" fill="#ddd6fe" fill-opacity="0.7" font-family="ui-monospace,Consolas,monospace" font-size="13" text-anchor="middle" letter-spacing="1">warstwa 3</text>
+        </g><text x="600" y="690" fill="#ddd6fe" fill-opacity="0.7" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">GL_TEXTURE_2D_ARRAY — jeden sampler, N warstw</text>
+  <rect x="1" y="1" width="1198" height="748" rx="2" fill="none" stroke="#ddd6fe" stroke-opacity=".08"/>
+</svg>

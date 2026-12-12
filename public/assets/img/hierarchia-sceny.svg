@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+  <defs>
+    <linearGradient id="lesson-hierarchia-sceny-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1512"/>
+      <stop offset=".55" stop-color="#06100d"/>
+      <stop offset="1" stop-color="#030806"/>
+    </linearGradient>
+    <radialGradient id="lesson-hierarchia-sceny-halo" cx="50%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity=".30"/>
+      <stop offset=".45" stop-color="#2dd4bf" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lesson-hierarchia-sceny-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#99f6e4"/>
+      <stop offset=".5" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#115e59"/>
+    </linearGradient>
+    <linearGradient id="lesson-hierarchia-sceny-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14211c"/>
+      <stop offset="1" stop-color="#0a1310"/>
+    </linearGradient>
+    <radialGradient id="lesson-hierarchia-sceny-sphere" cx="34%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#99f6e4"/>
+      <stop offset=".42" stop-color="#5eead4"/>
+      <stop offset=".78" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#115e59"/>
+    </radialGradient>
+    <linearGradient id="lesson-hierarchia-sceny-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity=".13"/>
+    </linearGradient>
+    <pattern id="lesson-hierarchia-sceny-grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0V46" fill="none" stroke="#99f6e4" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <pattern id="lesson-hierarchia-sceny-checker" width="56" height="56" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="#99f6e4" fill-opacity=".20"/>
+      <rect x="28" y="28" width="28" height="28" fill="#99f6e4" fill-opacity=".20"/>
+      <rect x="28" width="28" height="28" fill="#2dd4bf" fill-opacity=".08"/>
+      <rect y="28" width="28" height="28" fill="#2dd4bf" fill-opacity=".08"/>
+    </pattern>
+    <filter id="lesson-hierarchia-sceny-glow" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="lesson-hierarchia-sceny-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    
+  </defs>
+  <rect width="1200" height="750" fill="url(#lesson-hierarchia-sceny-bg)"/>
+  <rect width="1200" height="750" fill="url(#lesson-hierarchia-sceny-halo)"/>
+  <rect width="1200" height="750" fill="url(#lesson-hierarchia-sceny-grid)" opacity=".55"/>
+  <line x1="600" y1="180" x2="450" y2="320" stroke="#5eead4" stroke-opacity=".35" stroke-width="2"/><line x1="600" y1="180" x2="740" y2="320" stroke="#5eead4" stroke-opacity=".35" stroke-width="2"/><line x1="450" y1="320" x2="380" y2="470" stroke="#5eead4" stroke-opacity=".35" stroke-width="2"/><line x1="450" y1="320" x2="520" y2="470" stroke="#5eead4" stroke-opacity=".35" stroke-width="2"/><line x1="740" y1="320" x2="700" y2="470" stroke="#5eead4" stroke-opacity=".35" stroke-width="2"/><g>
+      <circle cx="600" cy="180" r="26" fill="#2dd4bf" fill-opacity=".16" stroke="#5eead4" stroke-opacity=".6"/>
+      <text x="600" y="185" fill="#99f6e4" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">0</text>
+      <text x="600" y="228" fill="#99f6e4" fill-opacity="0.55" font-family="ui-monospace,Consolas,monospace" font-size="11" text-anchor="middle" letter-spacing="1">root</text>
+    </g><g>
+      <circle cx="450" cy="320" r="26" fill="#2dd4bf" fill-opacity=".16" stroke="#5eead4" stroke-opacity=".6"/>
+      <text x="450" y="325" fill="#99f6e4" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">1</text>
+      <text x="450" y="368" fill="#99f6e4" fill-opacity="0.55" font-family="ui-monospace,Consolas,monospace" font-size="11" text-anchor="middle" letter-spacing="1">torso</text>
+    </g><g>
+      <circle cx="740" cy="320" r="26" fill="#2dd4bf" fill-opacity=".16" stroke="#5eead4" stroke-opacity=".6"/>
+      <text x="740" y="325" fill="#99f6e4" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">2</text>
+      <text x="740" y="368" fill="#99f6e4" fill-opacity="0.55" font-family="ui-monospace,Consolas,monospace" font-size="11" text-anchor="middle" letter-spacing="1">head</text>
+    </g><g>
+      <circle cx="380" cy="470" r="26" fill="#2dd4bf" fill-opacity=".16" stroke="#5eead4" stroke-opacity=".6"/>
+      <text x="380" y="475" fill="#99f6e4" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">3</text>
+      <text x="380" y="518" fill="#99f6e4" fill-opacity="0.55" font-family="ui-monospace,Consolas,monospace" font-size="11" text-anchor="middle" letter-spacing="1">ramię L</text>
+    </g><g>
+      <circle cx="520" cy="470" r="26" fill="#2dd4bf" fill-opacity=".16" stroke="#5eead4" stroke-opacity=".6"/>
+      <text x="520" y="475" fill="#99f6e4" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">4</text>
+      <text x="520" y="518" fill="#99f6e4" fill-opacity="0.55" font-family="ui-monospace,Consolas,monospace" font-size="11" text-anchor="middle" letter-spacing="1">ramię P</text>
+    </g><g>
+      <circle cx="700" cy="470" r="26" fill="#2dd4bf" fill-opacity=".16" stroke="#5eead4" stroke-opacity=".6"/>
+      <text x="700" y="475" fill="#99f6e4" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">5</text>
+      <text x="700" y="518" fill="#99f6e4" fill-opacity="0.55" font-family="ui-monospace,Consolas,monospace" font-size="11" text-anchor="middle" letter-spacing="1">kamera</text>
+    </g>
+    <text x="600" y="660" fill="#99f6e4" fill-opacity="0.7" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">macierz świata = parent.world · local</text>
+  <rect x="1" y="1" width="1198" height="748" rx="2" fill="none" stroke="#99f6e4" stroke-opacity=".08"/>
+</svg>

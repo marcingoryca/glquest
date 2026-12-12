@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+  <defs>
+    <linearGradient id="lesson-instancing-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1512"/>
+      <stop offset=".55" stop-color="#06100d"/>
+      <stop offset="1" stop-color="#030806"/>
+    </linearGradient>
+    <radialGradient id="lesson-instancing-halo" cx="50%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".30"/>
+      <stop offset=".45" stop-color="#22d3ee" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lesson-instancing-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a5f3fc"/>
+      <stop offset=".5" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="lesson-instancing-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14211c"/>
+      <stop offset="1" stop-color="#0a1310"/>
+    </linearGradient>
+    <radialGradient id="lesson-instancing-sphere" cx="34%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#a5f3fc"/>
+      <stop offset=".42" stop-color="#67e8f9"/>
+      <stop offset=".78" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </radialGradient>
+    <linearGradient id="lesson-instancing-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity=".13"/>
+    </linearGradient>
+    <pattern id="lesson-instancing-grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0V46" fill="none" stroke="#a5f3fc" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <pattern id="lesson-instancing-checker" width="56" height="56" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="#a5f3fc" fill-opacity=".20"/>
+      <rect x="28" y="28" width="28" height="28" fill="#a5f3fc" fill-opacity=".20"/>
+      <rect x="28" width="28" height="28" fill="#22d3ee" fill-opacity=".08"/>
+      <rect y="28" width="28" height="28" fill="#22d3ee" fill-opacity=".08"/>
+    </pattern>
+    <filter id="lesson-instancing-glow" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="lesson-instancing-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    
+  </defs>
+  <rect width="1200" height="750" fill="url(#lesson-instancing-bg)"/>
+  <rect width="1200" height="750" fill="url(#lesson-instancing-halo)"/>
+  <rect width="1200" height="750" fill="url(#lesson-instancing-grid)" opacity=".55"/>
+  <g><line x1="0" y1="470.0" x2="1200" y2="470.0" stroke="#a5f3fc" stroke-opacity="0.040"/><line x1="0" y1="478.2" x2="1200" y2="478.2" stroke="#a5f3fc" stroke-opacity="0.052"/><line x1="0" y1="496.5" x2="1200" y2="496.5" stroke="#a5f3fc" stroke-opacity="0.064"/><line x1="0" y1="522.8" x2="1200" y2="522.8" stroke="#a5f3fc" stroke-opacity="0.076"/><line x1="0" y1="556.2" x2="1200" y2="556.2" stroke="#a5f3fc" stroke-opacity="0.088"/><line x1="0" y1="595.9" x2="1200" y2="595.9" stroke="#a5f3fc" stroke-opacity="0.100"/><line x1="0" y1="641.7" x2="1200" y2="641.7" stroke="#a5f3fc" stroke-opacity="0.112"/><line x1="0" y1="693.1" x2="1200" y2="693.1" stroke="#a5f3fc" stroke-opacity="0.124"/><line x1="0" y1="750.0" x2="1200" y2="750.0" stroke="#a5f3fc" stroke-opacity="0.136"/><line x1="600" y1="470" x2="-160" y2="750" stroke="#a5f3fc" stroke-opacity=".055"/><line x1="600" y1="470" x2="-65" y2="750" stroke="#a5f3fc" stroke-opacity=".055"/><line x1="600" y1="470" x2="30" y2="750" stroke="#a5f3fc" stroke-opacity=".055"/><line x1="600" y1="470" x2="125" y2="750" stroke="#a5f3fc" stroke-opacity=".055"/><line x1="600" y1="470" x2="220" y2="750" stroke="#a5f3fc" stroke-opacity=".055"/><line x1="600" y1="470" x2="315" y2="750" stroke="#a5f3fc" stroke-opacity=".055"/><line x1="600" y1="470" x2="410" y2="750" stroke="#a5f3fc" stroke-opacity=".055"/><line x1="600" y1="470" x2="505" y2="750" stroke="#a5f3fc" stroke-opacity=".055"/><line x1="600" y1="470" x2="600" y2="750" stroke="#a5f3fc" stroke-opacity=".055"/><line x1="600" y1="470" x2="695" y2="750" stroke="#a5f3fc" stroke-opacity=".055"/><line x1="600" y1="470" x2="790" y2="750" stroke="#a5f3fc" stroke-opacity=".055"/><line x1="600" y1="470" x2="885" y2="750" stroke="#a5f3fc" stroke-opacity=".055"/><line x1="600" y1="470" x2="980" y2="750" stroke="#a5f3fc" stroke-opacity=".055"/><line x1="600" y1="470" x2="1075" y2="750" stroke="#a5f3fc" stroke-opacity=".055"/><line x1="600" y1="470" x2="1170" y2="750" stroke="#a5f3fc" stroke-opacity=".055"/><line x1="600" y1="470" x2="1265" y2="750" stroke="#a5f3fc" stroke-opacity=".055"/><line x1="600" y1="470" x2="1360" y2="750" stroke="#a5f3fc" stroke-opacity=".055"/><rect y="470" width="1200" height="280" fill="url(#lesson-instancing-floor)"/></g><g opacity="0.9">
+    <ellipse cx="260" cy="386.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="260,343 294,360 260,377 226,360" fill="#34d399" opacity=".92"/>
+    <polygon points="226,360 260,377 260,396.72 226,379.72" fill="#0f766e"/>
+    <polygon points="294,360 260,377 260,396.72 294,379.72" fill="#10b981" opacity=".72"/>
+    <polygon points="260,343 294,360 260,377 226,360" fill="none" stroke="#6ee7b7" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="375" cy="386.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="375,343 409,360 375,377 341,360" fill="#67e8f9" opacity=".92"/>
+    <polygon points="341,360 375,377 375,396.72 341,379.72" fill="#0e7490"/>
+    <polygon points="409,360 375,377 375,396.72 409,379.72" fill="#22d3ee" opacity=".72"/>
+    <polygon points="375,343 409,360 375,377 341,360" fill="none" stroke="#a5f3fc" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="490" cy="386.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="490,343 524,360 490,377 456,360" fill="#5eead4" opacity=".92"/>
+    <polygon points="456,360 490,377 490,396.72 456,379.72" fill="#115e59"/>
+    <polygon points="524,360 490,377 490,396.72 524,379.72" fill="#2dd4bf" opacity=".72"/>
+    <polygon points="490,343 524,360 490,377 456,360" fill="none" stroke="#99f6e4" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="605" cy="386.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="605,343 639,360 605,377 571,360" fill="#bef264" opacity=".92"/>
+    <polygon points="571,360 605,377 605,396.72 571,379.72" fill="#4d7c0f"/>
+    <polygon points="639,360 605,377 605,396.72 639,379.72" fill="#a3e635" opacity=".72"/>
+    <polygon points="605,343 639,360 605,377 571,360" fill="none" stroke="#d9f99d" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="720" cy="386.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="720,343 754,360 720,377 686,360" fill="#34d399" opacity=".92"/>
+    <polygon points="686,360 720,377 720,396.72 686,379.72" fill="#0f766e"/>
+    <polygon points="754,360 720,377 720,396.72 754,379.72" fill="#10b981" opacity=".72"/>
+    <polygon points="720,343 754,360 720,377 686,360" fill="none" stroke="#6ee7b7" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="835" cy="386.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="835,343 869,360 835,377 801,360" fill="#67e8f9" opacity=".92"/>
+    <polygon points="801,360 835,377 835,396.72 801,379.72" fill="#0e7490"/>
+    <polygon points="869,360 835,377 835,396.72 869,379.72" fill="#22d3ee" opacity=".72"/>
+    <polygon points="835,343 869,360 835,377 801,360" fill="none" stroke="#a5f3fc" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="950" cy="386.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="950,343 984,360 950,377 916,360" fill="#5eead4" opacity=".92"/>
+    <polygon points="916,360 950,377 950,396.72 916,379.72" fill="#115e59"/>
+    <polygon points="984,360 950,377 950,396.72 984,379.72" fill="#2dd4bf" opacity=".72"/>
+    <polygon points="950,343 984,360 950,377 916,360" fill="none" stroke="#99f6e4" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="278" cy="481.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="278,438 312,455 278,472 244,455" fill="#67e8f9" opacity=".92"/>
+    <polygon points="244,455 278,472 278,491.72 244,474.72" fill="#0e7490"/>
+    <polygon points="312,455 278,472 278,491.72 312,474.72" fill="#22d3ee" opacity=".72"/>
+    <polygon points="278,438 312,455 278,472 244,455" fill="none" stroke="#a5f3fc" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="393" cy="481.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="393,438 427,455 393,472 359,455" fill="#5eead4" opacity=".92"/>
+    <polygon points="359,455 393,472 393,491.72 359,474.72" fill="#115e59"/>
+    <polygon points="427,455 393,472 393,491.72 427,474.72" fill="#2dd4bf" opacity=".72"/>
+    <polygon points="393,438 427,455 393,472 359,455" fill="none" stroke="#99f6e4" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="508" cy="481.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="508,438 542,455 508,472 474,455" fill="#bef264" opacity=".92"/>
+    <polygon points="474,455 508,472 508,491.72 474,474.72" fill="#4d7c0f"/>
+    <polygon points="542,455 508,472 508,491.72 542,474.72" fill="#a3e635" opacity=".72"/>
+    <polygon points="508,438 542,455 508,472 474,455" fill="none" stroke="#d9f99d" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="623" cy="481.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="623,438 657,455 623,472 589,455" fill="#34d399" opacity=".92"/>
+    <polygon points="589,455 623,472 623,491.72 589,474.72" fill="#0f766e"/>
+    <polygon points="657,455 623,472 623,491.72 657,474.72" fill="#10b981" opacity=".72"/>
+    <polygon points="623,438 657,455 623,472 589,455" fill="none" stroke="#6ee7b7" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="738" cy="481.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="738,438 772,455 738,472 704,455" fill="#67e8f9" opacity=".92"/>
+    <polygon points="704,455 738,472 738,491.72 704,474.72" fill="#0e7490"/>
+    <polygon points="772,455 738,472 738,491.72 772,474.72" fill="#22d3ee" opacity=".72"/>
+    <polygon points="738,438 772,455 738,472 704,455" fill="none" stroke="#a5f3fc" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="853" cy="481.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="853,438 887,455 853,472 819,455" fill="#5eead4" opacity=".92"/>
+    <polygon points="819,455 853,472 853,491.72 819,474.72" fill="#115e59"/>
+    <polygon points="887,455 853,472 853,491.72 887,474.72" fill="#2dd4bf" opacity=".72"/>
+    <polygon points="853,438 887,455 853,472 819,455" fill="none" stroke="#99f6e4" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="968" cy="481.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="968,438 1002,455 968,472 934,455" fill="#bef264" opacity=".92"/>
+    <polygon points="934,455 968,472 968,491.72 934,474.72" fill="#4d7c0f"/>
+    <polygon points="1002,455 968,472 968,491.72 1002,474.72" fill="#a3e635" opacity=".72"/>
+    <polygon points="968,438 1002,455 968,472 934,455" fill="none" stroke="#d9f99d" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="296" cy="576.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="296,533 330,550 296,567 262,550" fill="#5eead4" opacity=".92"/>
+    <polygon points="262,550 296,567 296,586.72 262,569.72" fill="#115e59"/>
+    <polygon points="330,550 296,567 296,586.72 330,569.72" fill="#2dd4bf" opacity=".72"/>
+    <polygon points="296,533 330,550 296,567 262,550" fill="none" stroke="#99f6e4" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="411" cy="576.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="411,533 445,550 411,567 377,550" fill="#bef264" opacity=".92"/>
+    <polygon points="377,550 411,567 411,586.72 377,569.72" fill="#4d7c0f"/>
+    <polygon points="445,550 411,567 411,586.72 445,569.72" fill="#a3e635" opacity=".72"/>
+    <polygon points="411,533 445,550 411,567 377,550" fill="none" stroke="#d9f99d" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="526" cy="576.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="526,533 560,550 526,567 492,550" fill="#34d399" opacity=".92"/>
+    <polygon points="492,550 526,567 526,586.72 492,569.72" fill="#0f766e"/>
+    <polygon points="560,550 526,567 526,586.72 560,569.72" fill="#10b981" opacity=".72"/>
+    <polygon points="526,533 560,550 526,567 492,550" fill="none" stroke="#6ee7b7" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="641" cy="576.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="641,533 675,550 641,567 607,550" fill="#67e8f9" opacity=".92"/>
+    <polygon points="607,550 641,567 641,586.72 607,569.72" fill="#0e7490"/>
+    <polygon points="675,550 641,567 641,586.72 675,569.72" fill="#22d3ee" opacity=".72"/>
+    <polygon points="641,533 675,550 641,567 607,550" fill="none" stroke="#a5f3fc" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="756" cy="576.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="756,533 790,550 756,567 722,550" fill="#5eead4" opacity=".92"/>
+    <polygon points="722,550 756,567 756,586.72 722,569.72" fill="#115e59"/>
+    <polygon points="790,550 756,567 756,586.72 790,569.72" fill="#2dd4bf" opacity=".72"/>
+    <polygon points="756,533 790,550 756,567 722,550" fill="none" stroke="#99f6e4" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="871" cy="576.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="871,533 905,550 871,567 837,550" fill="#bef264" opacity=".92"/>
+    <polygon points="837,550 871,567 871,586.72 837,569.72" fill="#4d7c0f"/>
+    <polygon points="905,550 871,567 871,586.72 905,569.72" fill="#a3e635" opacity=".72"/>
+    <polygon points="871,533 905,550 871,567 837,550" fill="none" stroke="#d9f99d" stroke-opacity=".5"/>
+  </g><g opacity="0.9">
+    <ellipse cx="986" cy="576.52" rx="27.88" ry="6.800000000000001" fill="#000" opacity=".38" filter="url(#lesson-instancing-soft)"/>
+    <polygon points="986,533 1020,550 986,567 952,550" fill="#34d399" opacity=".92"/>
+    <polygon points="952,550 986,567 986,586.72 952,569.72" fill="#0f766e"/>
+    <polygon points="1020,550 986,567 986,586.72 1020,569.72" fill="#10b981" opacity=".72"/>
+    <polygon points="986,533 1020,550 986,567 952,550" fill="none" stroke="#6ee7b7" stroke-opacity=".5"/>
+  </g>
+    <text x="600" y="700" fill="#a5f3fc" fill-opacity="0.65" font-family="ui-monospace,Consolas,monospace" font-size="14" text-anchor="middle" letter-spacing="1">glDrawElementsInstanced — 21 instancji, 1 draw call</text>
+  <rect x="1" y="1" width="1198" height="748" rx="2" fill="none" stroke="#a5f3fc" stroke-opacity=".08"/>
+</svg>

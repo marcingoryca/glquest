@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+  <defs>
+    <linearGradient id="lesson-profilowanie-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1512"/>
+      <stop offset=".55" stop-color="#06100d"/>
+      <stop offset="1" stop-color="#030806"/>
+    </linearGradient>
+    <radialGradient id="lesson-profilowanie-halo" cx="50%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".30"/>
+      <stop offset=".45" stop-color="#22d3ee" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lesson-profilowanie-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a5f3fc"/>
+      <stop offset=".5" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="lesson-profilowanie-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14211c"/>
+      <stop offset="1" stop-color="#0a1310"/>
+    </linearGradient>
+    <radialGradient id="lesson-profilowanie-sphere" cx="34%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#a5f3fc"/>
+      <stop offset=".42" stop-color="#67e8f9"/>
+      <stop offset=".78" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </radialGradient>
+    <linearGradient id="lesson-profilowanie-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity=".13"/>
+    </linearGradient>
+    <pattern id="lesson-profilowanie-grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0V46" fill="none" stroke="#a5f3fc" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <pattern id="lesson-profilowanie-checker" width="56" height="56" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="#a5f3fc" fill-opacity=".20"/>
+      <rect x="28" y="28" width="28" height="28" fill="#a5f3fc" fill-opacity=".20"/>
+      <rect x="28" width="28" height="28" fill="#22d3ee" fill-opacity=".08"/>
+      <rect y="28" width="28" height="28" fill="#22d3ee" fill-opacity=".08"/>
+    </pattern>
+    <filter id="lesson-profilowanie-glow" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="lesson-profilowanie-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    
+  </defs>
+  <rect width="1200" height="750" fill="url(#lesson-profilowanie-bg)"/>
+  <rect width="1200" height="750" fill="url(#lesson-profilowanie-halo)"/>
+  <rect width="1200" height="750" fill="url(#lesson-profilowanie-grid)" opacity=".55"/>
+  <text x="600" y="180" fill="#a5f3fc" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="20" text-anchor="middle" letter-spacing="1">GPU TIMELINE — 16.6 ms</text>
+    <line x1="140" y1="380" x2="1060" y2="380" stroke="#67e8f9" stroke-opacity=".3"/>
+    <g>
+          <rect x="140" y="300" width="144" height="46" rx="8" fill="#fbbf24" fill-opacity=".4" stroke="#fcd34d" stroke-opacity=".7"/>
+          <text x="212" y="330" fill="#fde68a" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle" letter-spacing="1">Shadow</text>
+        </g><g>
+          <rect x="298" y="300" width="368" height="46" rx="8" fill="#22d3ee" fill-opacity=".4" stroke="#67e8f9" stroke-opacity=".7"/>
+          <text x="482" y="330" fill="#a5f3fc" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle" letter-spacing="1">GBuffer</text>
+        </g><g>
+          <rect x="680" y="300" width="176" height="46" rx="8" fill="#2dd4bf" fill-opacity=".4" stroke="#5eead4" stroke-opacity=".7"/>
+          <text x="768" y="330" fill="#99f6e4" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle" letter-spacing="1">SSAO</text>
+        </g><g>
+          <rect x="870" y="300" width="512" height="46" rx="8" fill="#10b981" fill-opacity=".4" stroke="#34d399" stroke-opacity=".7"/>
+          <text x="1126" y="330" fill="#6ee7b7" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle" letter-spacing="1">Lighting</text>
+        </g><g>
+          <rect x="1396" y="300" width="160" height="46" rx="8" fill="#fb7185" fill-opacity=".4" stroke="#fda4af" stroke-opacity=".7"/>
+          <text x="1476" y="330" fill="#fecdd3" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle" letter-spacing="1">Bloom</text>
+        </g><g>
+          <rect x="1570" y="300" width="96" height="46" rx="8" fill="#a3e635" fill-opacity=".4" stroke="#bef264" stroke-opacity=".7"/>
+          <text x="1618" y="330" fill="#d9f99d" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle" letter-spacing="1">Post</text>
+        </g>
+    <text x="600" y="560" fill="#a5f3fc" fill-opacity="0.6" font-family="ui-monospace,Consolas,monospace" font-size="14" text-anchor="middle" letter-spacing="1">glQueryCounter / timestamp query</text>
+    <text x="600" y="660" fill="#6ee7b7" fill-opacity="0.7" font-family="ui-monospace,Consolas,monospace" font-size="16" text-anchor="middle" letter-spacing="1">RenderDoc · Nsight · PIX</text>
+  <rect x="1" y="1" width="1198" height="748" rx="2" fill="none" stroke="#a5f3fc" stroke-opacity=".08"/>
+</svg>

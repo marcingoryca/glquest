@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+  <defs>
+    <linearGradient id="lesson-deferred-shading-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1512"/>
+      <stop offset=".55" stop-color="#06100d"/>
+      <stop offset="1" stop-color="#030806"/>
+    </linearGradient>
+    <radialGradient id="lesson-deferred-shading-halo" cx="50%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".30"/>
+      <stop offset=".45" stop-color="#22d3ee" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lesson-deferred-shading-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a5f3fc"/>
+      <stop offset=".5" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="lesson-deferred-shading-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14211c"/>
+      <stop offset="1" stop-color="#0a1310"/>
+    </linearGradient>
+    <radialGradient id="lesson-deferred-shading-sphere" cx="34%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#a5f3fc"/>
+      <stop offset=".42" stop-color="#67e8f9"/>
+      <stop offset=".78" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </radialGradient>
+    <linearGradient id="lesson-deferred-shading-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity=".13"/>
+    </linearGradient>
+    <pattern id="lesson-deferred-shading-grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0V46" fill="none" stroke="#a5f3fc" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <pattern id="lesson-deferred-shading-checker" width="56" height="56" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="#a5f3fc" fill-opacity=".20"/>
+      <rect x="28" y="28" width="28" height="28" fill="#a5f3fc" fill-opacity=".20"/>
+      <rect x="28" width="28" height="28" fill="#22d3ee" fill-opacity=".08"/>
+      <rect y="28" width="28" height="28" fill="#22d3ee" fill-opacity=".08"/>
+    </pattern>
+    <filter id="lesson-deferred-shading-glow" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="lesson-deferred-shading-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    
+  </defs>
+  <rect width="1200" height="750" fill="url(#lesson-deferred-shading-bg)"/>
+  <rect width="1200" height="750" fill="url(#lesson-deferred-shading-halo)"/>
+  <rect width="1200" height="750" fill="url(#lesson-deferred-shading-grid)" opacity=".55"/>
+  <g>
+          <rect x="90" y="200" width="220" height="260" rx="14" fill="#10b981" fill-opacity=".13" stroke="#34d399" stroke-opacity=".5"/>
+          <text x="200" y="250" fill="#6ee7b7" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="17" text-anchor="middle" letter-spacing="1">Albedo</text>
+          <text x="200" y="280" fill="#6ee7b7" fill-opacity="0.55" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle" letter-spacing="1">RGB8</text>
+          <rect x="120" y="320" width="160" height="100" rx="8" fill="#050c09" stroke="#34d399" stroke-opacity=".3"/>
+          <text x="200" y="376" fill="#6ee7b7" fill-opacity="0.5" font-family="ui-monospace,Consolas,monospace" font-size="13" text-anchor="middle" letter-spacing="1">RT0</text>
+        </g><g>
+          <rect x="354" y="200" width="220" height="260" rx="14" fill="#22d3ee" fill-opacity=".13" stroke="#67e8f9" stroke-opacity=".5"/>
+          <text x="464" y="250" fill="#a5f3fc" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="17" text-anchor="middle" letter-spacing="1">Normal</text>
+          <text x="464" y="280" fill="#a5f3fc" fill-opacity="0.55" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle" letter-spacing="1">RGB16F</text>
+          <rect x="384" y="320" width="160" height="100" rx="8" fill="#050c09" stroke="#67e8f9" stroke-opacity=".3"/>
+          <text x="464" y="376" fill="#a5f3fc" fill-opacity="0.5" font-family="ui-monospace,Consolas,monospace" font-size="13" text-anchor="middle" letter-spacing="1">RT1</text>
+        </g><g>
+          <rect x="618" y="200" width="220" height="260" rx="14" fill="#2dd4bf" fill-opacity=".13" stroke="#5eead4" stroke-opacity=".5"/>
+          <text x="728" y="250" fill="#99f6e4" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="17" text-anchor="middle" letter-spacing="1">Position</text>
+          <text x="728" y="280" fill="#99f6e4" fill-opacity="0.55" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle" letter-spacing="1">RGB16F</text>
+          <rect x="648" y="320" width="160" height="100" rx="8" fill="#050c09" stroke="#5eead4" stroke-opacity=".3"/>
+          <text x="728" y="376" fill="#99f6e4" fill-opacity="0.5" font-family="ui-monospace,Consolas,monospace" font-size="13" text-anchor="middle" letter-spacing="1">RT2</text>
+        </g><g>
+          <rect x="882" y="200" width="220" height="260" rx="14" fill="#a3e635" fill-opacity=".13" stroke="#bef264" stroke-opacity=".5"/>
+          <text x="992" y="250" fill="#d9f99d" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="17" text-anchor="middle" letter-spacing="1">Rough/Metal</text>
+          <text x="992" y="280" fill="#d9f99d" fill-opacity="0.55" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle" letter-spacing="1">RGBA8</text>
+          <rect x="912" y="320" width="160" height="100" rx="8" fill="#050c09" stroke="#bef264" stroke-opacity=".3"/>
+          <text x="992" y="376" fill="#d9f99d" fill-opacity="0.5" font-family="ui-monospace,Consolas,monospace" font-size="13" text-anchor="middle" letter-spacing="1">RT3</text>
+        </g>
+    <g stroke="#67e8f9" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="600" y1="520" x2="600" y2="570"/>
+    <path d="M593 565 L600 570 L593 575"/>
+  </g>
+    <text x="600" y="620" fill="#a5f3fc" fill-opacity="0.75" font-family="ui-monospace,Consolas,monospace" font-size="16" text-anchor="middle" letter-spacing="1">G-buffer → deferred lighting pass</text>
+  <rect x="1" y="1" width="1198" height="748" rx="2" fill="none" stroke="#a5f3fc" stroke-opacity=".08"/>
+</svg>

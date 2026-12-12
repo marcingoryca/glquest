@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+  <defs>
+    <linearGradient id="lesson-zarzadzanie-zasobami-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1512"/>
+      <stop offset=".55" stop-color="#06100d"/>
+      <stop offset="1" stop-color="#030806"/>
+    </linearGradient>
+    <radialGradient id="lesson-zarzadzanie-zasobami-halo" cx="50%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#10b981" stop-opacity=".30"/>
+      <stop offset=".45" stop-color="#10b981" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lesson-zarzadzanie-zasobami-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6ee7b7"/>
+      <stop offset=".5" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="lesson-zarzadzanie-zasobami-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14211c"/>
+      <stop offset="1" stop-color="#0a1310"/>
+    </linearGradient>
+    <radialGradient id="lesson-zarzadzanie-zasobami-sphere" cx="34%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#6ee7b7"/>
+      <stop offset=".42" stop-color="#34d399"/>
+      <stop offset=".78" stop-color="#10b981"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </radialGradient>
+    <linearGradient id="lesson-zarzadzanie-zasobami-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity=".13"/>
+    </linearGradient>
+    <pattern id="lesson-zarzadzanie-zasobami-grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0V46" fill="none" stroke="#6ee7b7" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <pattern id="lesson-zarzadzanie-zasobami-checker" width="56" height="56" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="#6ee7b7" fill-opacity=".20"/>
+      <rect x="28" y="28" width="28" height="28" fill="#6ee7b7" fill-opacity=".20"/>
+      <rect x="28" width="28" height="28" fill="#10b981" fill-opacity=".08"/>
+      <rect y="28" width="28" height="28" fill="#10b981" fill-opacity=".08"/>
+    </pattern>
+    <filter id="lesson-zarzadzanie-zasobami-glow" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="lesson-zarzadzanie-zasobami-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    
+  </defs>
+  <rect width="1200" height="750" fill="url(#lesson-zarzadzanie-zasobami-bg)"/>
+  <rect width="1200" height="750" fill="url(#lesson-zarzadzanie-zasobami-halo)"/>
+  <rect width="1200" height="750" fill="url(#lesson-zarzadzanie-zasobami-grid)" opacity=".55"/>
+  <g>
+          <rect x="200" y="200" width="800" height="62" rx="10" fill="#10b981" fill-opacity=".08" stroke="#34d399" stroke-opacity=".2"/>
+          <text x="240" y="238" fill="#6ee7b7" fill-opacity="0.7" font-family="ui-monospace,Consolas,monospace" font-size="13" text-anchor="start" letter-spacing="1">handle 0</text>
+          <rect x="430" y="220" width="180" height="20" rx="6" fill="#22d3ee" fill-opacity=".28"/>
+          <text x="1080" y="238" fill="#a5f3fc" fill-opacity="0.5" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="end" letter-spacing="1">mesh</text>
+        </g><g>
+          <rect x="200" y="282" width="800" height="62" rx="10" fill="#10b981" fill-opacity=".08" stroke="#34d399" stroke-opacity=".2"/>
+          <text x="240" y="320" fill="#6ee7b7" fill-opacity="0.7" font-family="ui-monospace,Consolas,monospace" font-size="13" text-anchor="start" letter-spacing="1">handle 1</text>
+          <rect x="430" y="302" width="220" height="20" rx="6" fill="#22d3ee" fill-opacity=".28"/>
+          <text x="1080" y="320" fill="#a5f3fc" fill-opacity="0.5" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="end" letter-spacing="1">texture</text>
+        </g><g>
+          <rect x="200" y="364" width="800" height="62" rx="10" fill="#10b981" fill-opacity=".08" stroke="#34d399" stroke-opacity=".2"/>
+          <text x="240" y="402" fill="#6ee7b7" fill-opacity="0.7" font-family="ui-monospace,Consolas,monospace" font-size="13" text-anchor="start" letter-spacing="1">handle 2</text>
+          <rect x="430" y="384" width="260" height="20" rx="6" fill="#22d3ee" fill-opacity=".28"/>
+          <text x="1080" y="402" fill="#a5f3fc" fill-opacity="0.5" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="end" letter-spacing="1">shader</text>
+        </g><g>
+          <rect x="200" y="446" width="800" height="62" rx="10" fill="#10b981" fill-opacity=".08" stroke="#34d399" stroke-opacity=".2"/>
+          <text x="240" y="484" fill="#6ee7b7" fill-opacity="0.7" font-family="ui-monospace,Consolas,monospace" font-size="13" text-anchor="start" letter-spacing="1">handle 3</text>
+          <rect x="430" y="466" width="300" height="20" rx="6" fill="#22d3ee" fill-opacity=".28"/>
+          <text x="1080" y="484" fill="#a5f3fc" fill-opacity="0.5" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="end" letter-spacing="1">material</text>
+        </g><g>
+          <rect x="200" y="528" width="800" height="62" rx="10" fill="#10b981" fill-opacity=".08" stroke="#34d399" stroke-opacity=".2"/>
+          <text x="240" y="566" fill="#6ee7b7" fill-opacity="0.7" font-family="ui-monospace,Consolas,monospace" font-size="13" text-anchor="start" letter-spacing="1">handle 4</text>
+          <rect x="430" y="548" width="340" height="20" rx="6" fill="#22d3ee" fill-opacity=".28"/>
+          <text x="1080" y="566" fill="#a5f3fc" fill-opacity="0.5" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="end" letter-spacing="1">env</text>
+        </g><text x="600" y="690" fill="#6ee7b7" fill-opacity="0.65" font-family="ui-monospace,Consolas,monospace" font-size="14" text-anchor="middle" letter-spacing="1">pule zasobów · liczniki referencji · hot reload</text>
+  <rect x="1" y="1" width="1198" height="748" rx="2" fill="none" stroke="#6ee7b7" stroke-opacity=".08"/>
+</svg>

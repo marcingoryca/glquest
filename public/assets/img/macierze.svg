@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+  <defs>
+    <linearGradient id="lesson-macierze-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1512"/>
+      <stop offset=".55" stop-color="#06100d"/>
+      <stop offset="1" stop-color="#030806"/>
+    </linearGradient>
+    <radialGradient id="lesson-macierze-halo" cx="50%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".30"/>
+      <stop offset=".45" stop-color="#22d3ee" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lesson-macierze-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a5f3fc"/>
+      <stop offset=".5" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="lesson-macierze-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14211c"/>
+      <stop offset="1" stop-color="#0a1310"/>
+    </linearGradient>
+    <radialGradient id="lesson-macierze-sphere" cx="34%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#a5f3fc"/>
+      <stop offset=".42" stop-color="#67e8f9"/>
+      <stop offset=".78" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </radialGradient>
+    <linearGradient id="lesson-macierze-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity=".13"/>
+    </linearGradient>
+    <pattern id="lesson-macierze-grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0V46" fill="none" stroke="#a5f3fc" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <pattern id="lesson-macierze-checker" width="56" height="56" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="#a5f3fc" fill-opacity=".20"/>
+      <rect x="28" y="28" width="28" height="28" fill="#a5f3fc" fill-opacity=".20"/>
+      <rect x="28" width="28" height="28" fill="#22d3ee" fill-opacity=".08"/>
+      <rect y="28" width="28" height="28" fill="#22d3ee" fill-opacity=".08"/>
+    </pattern>
+    <filter id="lesson-macierze-glow" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="lesson-macierze-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    
+  </defs>
+  <rect width="1200" height="750" fill="url(#lesson-macierze-bg)"/>
+  <rect width="1200" height="750" fill="url(#lesson-macierze-halo)"/>
+  <rect width="1200" height="750" fill="url(#lesson-macierze-grid)" opacity=".55"/>
+  <text x="600" y="200" fill="#6ee7b7" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="24" text-anchor="middle" letter-spacing="1">PRZESTRZENIE WSPÓŁRZĘDNYCH</text>
+    <g><rect x="80" y="300" width="140" height="90" rx="12" fill="#10b981" fill-opacity=".13" stroke="#34d399" stroke-opacity=".5"/>
+        <text x="150" y="350" fill="#6ee7b7" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="16" text-anchor="middle" letter-spacing="1">Lokalna</text></g><g stroke="#34d399" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="220" y1="345" x2="258" y2="345"/>
+    <path d="M251 340 L258 345 L251 350"/>
+  </g><g><rect x="258" y="300" width="140" height="90" rx="12" fill="#22d3ee" fill-opacity=".13" stroke="#67e8f9" stroke-opacity=".5"/>
+        <text x="328" y="350" fill="#a5f3fc" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="16" text-anchor="middle" letter-spacing="1">Świat</text></g><g stroke="#67e8f9" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="398" y1="345" x2="436" y2="345"/>
+    <path d="M429 340 L436 345 L429 350"/>
+  </g><g><rect x="436" y="300" width="140" height="90" rx="12" fill="#2dd4bf" fill-opacity=".13" stroke="#5eead4" stroke-opacity=".5"/>
+        <text x="506" y="350" fill="#99f6e4" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="16" text-anchor="middle" letter-spacing="1">Widok</text></g><g stroke="#5eead4" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="576" y1="345" x2="614" y2="345"/>
+    <path d="M607 340 L614 345 L607 350"/>
+  </g><g><rect x="614" y="300" width="140" height="90" rx="12" fill="#a3e635" fill-opacity=".13" stroke="#bef264" stroke-opacity=".5"/>
+        <text x="684" y="350" fill="#d9f99d" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="16" text-anchor="middle" letter-spacing="1">Clip</text></g><g stroke="#bef264" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="754" y1="345" x2="792" y2="345"/>
+    <path d="M785 340 L792 345 L785 350"/>
+  </g><g><rect x="792" y="300" width="140" height="90" rx="12" fill="#fbbf24" fill-opacity=".13" stroke="#fcd34d" stroke-opacity=".5"/>
+        <text x="862" y="350" fill="#fde68a" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="16" text-anchor="middle" letter-spacing="1">NDC</text></g><g stroke="#fcd34d" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="932" y1="345" x2="970" y2="345"/>
+    <path d="M963 340 L970 345 L963 350"/>
+  </g><g><rect x="970" y="300" width="140" height="90" rx="12" fill="#a78bfa" fill-opacity=".13" stroke="#c4b5fd" stroke-opacity=".5"/>
+        <text x="1040" y="350" fill="#ddd6fe" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="16" text-anchor="middle" letter-spacing="1">Okno</text></g>
+    <text x="150" y="432" fill="#a5f3fc" fill-opacity="0.6" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle" letter-spacing="1">model</text><text x="328" y="432" fill="#a5f3fc" fill-opacity="0.6" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle" letter-spacing="1">view</text><text x="506" y="432" fill="#a5f3fc" fill-opacity="0.6" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle" letter-spacing="1">projection</text><text x="684" y="432" fill="#a5f3fc" fill-opacity="0.6" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle" letter-spacing="1">÷ w</text><text x="862" y="432" fill="#a5f3fc" fill-opacity="0.6" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle" letter-spacing="1">viewport</text>
+    <text x="600" y="620" fill="#d9f99d" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="18" text-anchor="middle" letter-spacing="1">uMVP = projection · view · model</text>
+  <rect x="1" y="1" width="1198" height="748" rx="2" fill="none" stroke="#a5f3fc" stroke-opacity=".08"/>
+</svg>

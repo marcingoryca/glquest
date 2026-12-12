@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+  <defs>
+    <linearGradient id="lesson-architektura-renderera-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1512"/>
+      <stop offset=".55" stop-color="#06100d"/>
+      <stop offset="1" stop-color="#030806"/>
+    </linearGradient>
+    <radialGradient id="lesson-architektura-renderera-halo" cx="50%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#10b981" stop-opacity=".30"/>
+      <stop offset=".45" stop-color="#10b981" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lesson-architektura-renderera-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6ee7b7"/>
+      <stop offset=".5" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="lesson-architektura-renderera-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14211c"/>
+      <stop offset="1" stop-color="#0a1310"/>
+    </linearGradient>
+    <radialGradient id="lesson-architektura-renderera-sphere" cx="34%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#6ee7b7"/>
+      <stop offset=".42" stop-color="#34d399"/>
+      <stop offset=".78" stop-color="#10b981"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </radialGradient>
+    <linearGradient id="lesson-architektura-renderera-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity=".13"/>
+    </linearGradient>
+    <pattern id="lesson-architektura-renderera-grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0V46" fill="none" stroke="#6ee7b7" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <pattern id="lesson-architektura-renderera-checker" width="56" height="56" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="#6ee7b7" fill-opacity=".20"/>
+      <rect x="28" y="28" width="28" height="28" fill="#6ee7b7" fill-opacity=".20"/>
+      <rect x="28" width="28" height="28" fill="#10b981" fill-opacity=".08"/>
+      <rect y="28" width="28" height="28" fill="#10b981" fill-opacity=".08"/>
+    </pattern>
+    <filter id="lesson-architektura-renderera-glow" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="lesson-architektura-renderera-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    
+  </defs>
+  <rect width="1200" height="750" fill="url(#lesson-architektura-renderera-bg)"/>
+  <rect width="1200" height="750" fill="url(#lesson-architektura-renderera-halo)"/>
+  <rect width="1200" height="750" fill="url(#lesson-architektura-renderera-grid)" opacity=".55"/>
+  <g stroke="#34d399" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="440" y1="280" x2="560" y2="210"/>
+    <path d="M553 205 L560 210 L553 215"/>
+  </g><g stroke="#34d399" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="440" y1="280" x2="560" y2="370"/>
+    <path d="M553 365 L560 370 L553 375"/>
+  </g><g stroke="#34d399" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="580" y1="220" x2="780" y2="340"/>
+    <path d="M773 335 L780 340 L773 345"/>
+  </g><g stroke="#34d399" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="780" y1="370" x2="880" y2="370"/>
+    <path d="M873 365 L880 370 L873 375"/>
+  </g><g stroke="#34d399" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="780" y1="530" x2="880" y2="400"/>
+    <path d="M873 395 L880 400 L873 405"/>
+  </g><g stroke="#34d399" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="440" y1="280" x2="780" y2="530"/>
+    <path d="M773 525 L780 530 L773 535"/>
+  </g><g>
+      <rect x="200" y="220" width="240" height="120" rx="14" fill="#10b981" fill-opacity=".14" stroke="#34d399" stroke-opacity=".5"/>
+      <text x="320" y="285" fill="#6ee7b7" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">Renderer</text>
+    </g><g>
+      <rect x="560" y="160" width="220" height="100" rx="14" fill="#22d3ee" fill-opacity=".14" stroke="#67e8f9" stroke-opacity=".5"/>
+      <text x="670" y="215" fill="#a5f3fc" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">Asset Manager</text>
+    </g><g>
+      <rect x="560" y="320" width="220" height="100" rx="14" fill="#2dd4bf" fill-opacity=".14" stroke="#5eead4" stroke-opacity=".5"/>
+      <text x="670" y="375" fill="#99f6e4" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">Scene / ECS</text>
+    </g><g>
+      <rect x="560" y="480" width="220" height="100" rx="14" fill="#a3e635" fill-opacity=".14" stroke="#bef264" stroke-opacity=".5"/>
+      <text x="670" y="535" fill="#d9f99d" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">RHI Layer</text>
+    </g><g>
+      <rect x="880" y="320" width="200" height="100" rx="14" fill="#a78bfa" fill-opacity=".14" stroke="#c4b5fd" stroke-opacity=".5"/>
+      <text x="980" y="375" fill="#ddd6fe" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">GPU</text>
+    </g>
+    <text x="600" y="680" fill="#6ee7b7" fill-opacity="0.7" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">warstwy · interfejsy · jednokierunkowe zależności</text>
+  <rect x="1" y="1" width="1198" height="748" rx="2" fill="none" stroke="#6ee7b7" stroke-opacity=".08"/>
+</svg>

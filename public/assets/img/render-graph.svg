@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+  <defs>
+    <linearGradient id="lesson-render-graph-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1512"/>
+      <stop offset=".55" stop-color="#06100d"/>
+      <stop offset="1" stop-color="#030806"/>
+    </linearGradient>
+    <radialGradient id="lesson-render-graph-halo" cx="50%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#10b981" stop-opacity=".30"/>
+      <stop offset=".45" stop-color="#10b981" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lesson-render-graph-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6ee7b7"/>
+      <stop offset=".5" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="lesson-render-graph-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14211c"/>
+      <stop offset="1" stop-color="#0a1310"/>
+    </linearGradient>
+    <radialGradient id="lesson-render-graph-sphere" cx="34%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#6ee7b7"/>
+      <stop offset=".42" stop-color="#34d399"/>
+      <stop offset=".78" stop-color="#10b981"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </radialGradient>
+    <linearGradient id="lesson-render-graph-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity=".13"/>
+    </linearGradient>
+    <pattern id="lesson-render-graph-grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0V46" fill="none" stroke="#6ee7b7" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <pattern id="lesson-render-graph-checker" width="56" height="56" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="#6ee7b7" fill-opacity=".20"/>
+      <rect x="28" y="28" width="28" height="28" fill="#6ee7b7" fill-opacity=".20"/>
+      <rect x="28" width="28" height="28" fill="#10b981" fill-opacity=".08"/>
+      <rect y="28" width="28" height="28" fill="#10b981" fill-opacity=".08"/>
+    </pattern>
+    <filter id="lesson-render-graph-glow" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="lesson-render-graph-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    
+  </defs>
+  <rect width="1200" height="750" fill="url(#lesson-render-graph-bg)"/>
+  <rect width="1200" height="750" fill="url(#lesson-render-graph-halo)"/>
+  <rect width="1200" height="750" fill="url(#lesson-render-graph-grid)" opacity=".55"/>
+  <g stroke="#67e8f9" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="330" y1="220" x2="488" y2="160"/>
+    <path d="M481 155 L488 160 L481 165"/>
+  </g><g stroke="#34d399" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="630" y1="160" x2="788" y2="220"/>
+    <path d="M781 215 L788 220 L781 225"/>
+  </g><g stroke="#5eead4" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="630" y1="160" x2="388" y2="420"/>
+    <path d="M381 415 L388 420 L381 425"/>
+  </g><g stroke="#34d399" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="530" y1="420" x2="788" y2="220"/>
+    <path d="M781 215 L788 220 L781 225"/>
+  </g><g stroke="#fda4af" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="930" y1="220" x2="648" y2="440"/>
+    <path d="M641 435 L648 440 L641 445"/>
+  </g><g stroke="#bef264" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="790" y1="440" x2="888" y2="480"/>
+    <path d="M881 475 L888 480 L881 485"/>
+  </g><g stroke="#bef264" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="930" y1="220" x2="888" y2="480"/>
+    <path d="M881 475 L888 480 L881 485"/>
+  </g><g>
+      <rect x="190" y="188" width="140" height="64" rx="12" fill="#fbbf24" fill-opacity=".15" stroke="#fcd34d" stroke-opacity=".55"/>
+      <text x="260" y="225" fill="#fde68a" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="14" text-anchor="middle" letter-spacing="1">Shadow</text>
+    </g><g>
+      <rect x="490" y="128" width="140" height="64" rx="12" fill="#22d3ee" fill-opacity=".15" stroke="#67e8f9" stroke-opacity=".55"/>
+      <text x="560" y="165" fill="#a5f3fc" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="14" text-anchor="middle" letter-spacing="1">GBuffer</text>
+    </g><g>
+      <rect x="790" y="188" width="140" height="64" rx="12" fill="#10b981" fill-opacity=".15" stroke="#34d399" stroke-opacity=".55"/>
+      <text x="860" y="225" fill="#6ee7b7" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="14" text-anchor="middle" letter-spacing="1">Lighting</text>
+    </g><g>
+      <rect x="390" y="388" width="140" height="64" rx="12" fill="#2dd4bf" fill-opacity=".15" stroke="#5eead4" stroke-opacity=".55"/>
+      <text x="460" y="425" fill="#99f6e4" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="14" text-anchor="middle" letter-spacing="1">SSAO</text>
+    </g><g>
+      <rect x="650" y="408" width="140" height="64" rx="12" fill="#fb7185" fill-opacity=".15" stroke="#fda4af" stroke-opacity=".55"/>
+      <text x="720" y="445" fill="#fecdd3" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="14" text-anchor="middle" letter-spacing="1">Bloom</text>
+    </g><g>
+      <rect x="890" y="448" width="140" height="64" rx="12" fill="#a3e635" fill-opacity=".15" stroke="#bef264" stroke-opacity=".55"/>
+      <text x="960" y="485" fill="#d9f99d" fill-opacity="0.9" font-family="ui-monospace,Consolas,monospace" font-size="14" text-anchor="middle" letter-spacing="1">Tonemap</text>
+    </g>
+    <text x="600" y="660" fill="#6ee7b7" fill-opacity="0.7" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">passes · zasoby · zależności · aliasing</text>
+  <rect x="1" y="1" width="1198" height="748" rx="2" fill="none" stroke="#6ee7b7" stroke-opacity=".08"/>
+</svg>

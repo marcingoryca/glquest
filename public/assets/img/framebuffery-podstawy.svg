@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+  <defs>
+    <linearGradient id="lesson-framebuffery-podstawy-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1512"/>
+      <stop offset=".55" stop-color="#06100d"/>
+      <stop offset="1" stop-color="#030806"/>
+    </linearGradient>
+    <radialGradient id="lesson-framebuffery-podstawy-halo" cx="50%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity=".30"/>
+      <stop offset=".45" stop-color="#a78bfa" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lesson-framebuffery-podstawy-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ddd6fe"/>
+      <stop offset=".5" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#5b21b6"/>
+    </linearGradient>
+    <linearGradient id="lesson-framebuffery-podstawy-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14211c"/>
+      <stop offset="1" stop-color="#0a1310"/>
+    </linearGradient>
+    <radialGradient id="lesson-framebuffery-podstawy-sphere" cx="34%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#ddd6fe"/>
+      <stop offset=".42" stop-color="#c4b5fd"/>
+      <stop offset=".78" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#5b21b6"/>
+    </radialGradient>
+    <linearGradient id="lesson-framebuffery-podstawy-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity=".13"/>
+    </linearGradient>
+    <pattern id="lesson-framebuffery-podstawy-grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0V46" fill="none" stroke="#ddd6fe" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <pattern id="lesson-framebuffery-podstawy-checker" width="56" height="56" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="#ddd6fe" fill-opacity=".20"/>
+      <rect x="28" y="28" width="28" height="28" fill="#ddd6fe" fill-opacity=".20"/>
+      <rect x="28" width="28" height="28" fill="#a78bfa" fill-opacity=".08"/>
+      <rect y="28" width="28" height="28" fill="#a78bfa" fill-opacity=".08"/>
+    </pattern>
+    <filter id="lesson-framebuffery-podstawy-glow" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="lesson-framebuffery-podstawy-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    
+  </defs>
+  <rect width="1200" height="750" fill="url(#lesson-framebuffery-podstawy-bg)"/>
+  <rect width="1200" height="750" fill="url(#lesson-framebuffery-podstawy-halo)"/>
+  <rect width="1200" height="750" fill="url(#lesson-framebuffery-podstawy-grid)" opacity=".55"/>
+  <g>
+    <rect x="90" y="190" width="420" height="330" rx="14" fill="url(#lesson-framebuffery-podstawy-panel)" stroke="#a5f3fc" stroke-opacity=".2"/>
+    <rect x="90" y="190" width="420" height="38" rx="14" fill="#22d3ee" fill-opacity=".10"/>
+    <circle cx="110" cy="209" r="4" fill="#67e8f9"/>
+    <text x="126" y="214" fill="#a5f3fc" font-family="Arial,sans-serif" font-size="13" font-weight="bold" letter-spacing="1">SCENA</text>
+    <text x="108" y="252" fill="#a5f3fc" fill-opacity=".82" font-family="ui-monospace,Consolas,monospace" font-size="14">render do tekstury</text><rect x="108" y="274" width="300" height="8" rx="4" fill="#67e8f9" opacity="0.25"/>
+  </g>
+    <g stroke="#c4b5fd" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="520" y1="355" x2="610" y2="355"/>
+    <path d="M603 350 L610 355 L603 360"/>
+  </g>
+    <g>
+    <rect x="620" y="190" width="220" height="330" rx="14" fill="url(#lesson-framebuffery-podstawy-panel)" stroke="#ddd6fe" stroke-opacity=".2"/>
+    <rect x="620" y="190" width="220" height="38" rx="14" fill="#a78bfa" fill-opacity=".10"/>
+    <circle cx="640" cy="209" r="4" fill="#c4b5fd"/>
+    <text x="656" y="214" fill="#ddd6fe" font-family="Arial,sans-serif" font-size="13" font-weight="bold" letter-spacing="1">FBO</text>
+    <text x="638" y="252" fill="#ddd6fe" fill-opacity=".82" font-family="ui-monospace,Consolas,monospace" font-size="14">GL_COLOR_ATTACHMENT0</text><text x="638" y="278" fill="#ddd6fe" fill-opacity=".82" font-family="ui-monospace,Consolas,monospace" font-size="14">GL_DEPTH_ATTACHMENT</text><rect x="638" y="300" width="150" height="8" rx="4" fill="#c4b5fd" opacity="0.5"/><rect x="638" y="326" width="110" height="8" rx="4" fill="#c4b5fd" opacity="0.5"/>
+  </g>
+    <g stroke="#c4b5fd" stroke-opacity=".7" stroke-width="2" fill="none">
+    <line x1="850" y1="355" x2="940" y2="355"/>
+    <path d="M933 350 L940 355 L933 360"/>
+  </g>
+    <g>
+    <rect x="950" y="250" width="200" height="210" rx="14" fill="url(#lesson-framebuffery-podstawy-panel)" stroke="#fde68a" stroke-opacity=".2"/>
+    <rect x="950" y="250" width="200" height="38" rx="14" fill="#fbbf24" fill-opacity=".10"/>
+    <circle cx="970" cy="269" r="4" fill="#fcd34d"/>
+    <text x="986" y="274" fill="#fde68a" font-family="Arial,sans-serif" font-size="13" font-weight="bold" letter-spacing="1">EKRAN</text>
+    <text x="968" y="312" fill="#fde68a" fill-opacity=".82" font-family="ui-monospace,Consolas,monospace" font-size="14">fullscreen quad</text><rect x="968" y="334" width="140" height="8" rx="4" fill="#fcd34d" opacity="0.5"/>
+  </g>
+    <text x="600" y="620" fill="#ddd6fe" fill-opacity="0.7" font-family="ui-monospace,Consolas,monospace" font-size="15" text-anchor="middle" letter-spacing="1">render-to-texture → post-processing → swap buffers</text>
+  <rect x="1" y="1" width="1198" height="748" rx="2" fill="none" stroke="#ddd6fe" stroke-opacity=".08"/>
+</svg>
